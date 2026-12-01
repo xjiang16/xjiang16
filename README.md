@@ -40,10 +40,10 @@ A backend API that treats a LEGO collection like an investment portfolio: it tra
 ### 🐾 [Pet Emotion Detector](https://github.com/xjiang16/pet-emotion-detector)
 `Python` `TensorFlow/Keras` `Docker` `AWS EC2`
 
-An image classifier for pet emotions trained on 16,000+ images using MobileNetV2 transfer learning.
+An image classifier that sorts pet photos into 4 emotions (angry, happy, relaxed, sad), trained on 16,000+ images with MobileNetV2 transfer learning.
 
 - Containerized with Docker and deployed to AWS EC2 to serve predictions in the cloud
-- Reached 70% classification accuracy
+- Reached 70% validation accuracy across the 4 classes (random guessing would score 25%)
 
 ---
 
